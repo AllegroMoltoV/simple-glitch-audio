@@ -4,7 +4,7 @@ DAW 向けのグリッチエフェクトのオーディオプラグインです�
 
 A tempo-synced glitch effect for DAWs. It breaks the input into stutters, gates, reverses and bit crushing. VST® 3 and CLAP formats for Windows x64 and Linux x86_64.
 
-音のプラグイン倉庫くんの[掲載ページ](https://audio-soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-glitch-audio)から、検査を通った版を入手できます。 / Listed on [Audio Plugin Soko-kun](https://audio-soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-glitch-audio?lang=en), which links only to releases that passed its checks.
+音のプラグイン倉庫くんの[掲載ページ](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-glitch-audio)から、検査を通った版を入手できます。 / Listed on [Audio Plugin Soko-kun](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-glitch-audio?lang=en), which links only to releases that passed its checks.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/VST_Compatible_Logo_Steinberg_negative.png">
