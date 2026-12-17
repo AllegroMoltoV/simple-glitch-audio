@@ -1,5 +1,7 @@
 # Simple Glitch
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-glitch-audio)
+
 DAW 向けのグリッチエフェクトのオーディオプラグインです。入力された音を DAW のテンポに合わせて区切り、繰り返し・無音・逆再生とビット落としで崩します。Windows x64 と Linux x86_64 向けに、VST® 3 と CLAP の形式で配布します。
 
 A tempo-synced glitch effect for DAWs. It breaks the input into stutters, gates, reverses and bit crushing. VST® 3 and CLAP formats for Windows x64 and Linux x86_64.
@@ -112,3 +114,11 @@ The source code, workflow, documentation, and logo of this plugin were written w
 ### 1.0.0
 
 - 最初の版です。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-glitch-audio).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.

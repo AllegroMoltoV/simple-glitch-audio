@@ -62,7 +62,7 @@ jobs:
           bash .github/scripts/check-package.sh dist "${VST3_BINARY}"
           name="simple-glitch-${version}-${PLATFORM}.zip"
           (cd dist && cmake -E tar cf "../${name}" --format=zip -- *)
-          unzip -l "${name}"
+          cmake -E tar tvf "${name}"
           echo "version=${version}" >> "${GITHUB_OUTPUT}"
           echo "name=${name}" >> "${GITHUB_OUTPUT}"
 
